@@ -1,0 +1,216 @@
+# AquaDungeons Configuration
+# A premium dungeon plugin by Ylsoo
+
+# General Settings
+settings:
+  max-party-size: 4
+  dungeon-timeout-minutes: 30
+  countdown-seconds: 10
+  
+# Dungeon Settings
+dungeon:
+  # Size of the dungeon (in rooms)
+  min-rooms: 8
+  max-rooms: 15
+  
+  # Room dimensions
+  room-width: 15
+  room-height: 8
+  room-length: 15
+  
+  # Mob spawn settings
+  mobs:
+    enabled: true
+    min-per-room: 2
+    max-per-room: 5
+    types:
+      - ZOMBIE
+      - SKELETON
+      - SPIDER
+      - CAVE_SPIDER
+      - WITCH
+      
+  # Boss settings
+  boss:
+    enabled: true
+    type: WARDEN
+    health-multiplier: 2.0
+    
+# Difficulty Settings
+difficulty:
+  easy:
+    mob-health-multiplier: 0.75
+    mob-damage-multiplier: 0.75
+    loot-multiplier: 0.8
+  normal:
+    mob-health-multiplier: 1.0
+    mob-damage-multiplier: 1.0
+    loot-multiplier: 1.0
+  hard:
+    mob-health-multiplier: 1.5
+    mob-damage-multiplier: 1.5
+    loot-multiplier: 1.5
+  extreme:
+    mob-health-multiplier: 2.0
+    mob-damage-multiplier: 2.0
+    loot-multiplier: 2.0
+
+# Kits Configuration
+kits:
+  warrior:
+    display-name: "&c&lWarrior"
+    icon: IRON_SWORD
+    description:
+      - "&7A mighty warrior with"
+      - "&7powerful melee weapons"
+    items:
+      - material: IRON_SWORD
+        amount: 1
+        enchantments:
+          SHARPNESS: 2
+      - material: IRON_CHESTPLATE
+        amount: 1
+      - material: IRON_LEGGINGS
+        amount: 1
+      - material: IRON_BOOTS
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 16
+      - material: TORCH
+        amount: 32
+        
+  archer:
+    display-name: "&a&lArcher"
+    icon: BOW
+    description:
+      - "&7Master of ranged combat"
+      - "&7with deadly precision"
+    items:
+      - material: BOW
+        amount: 1
+        enchantments:
+          POWER: 2
+          INFINITY: 1
+      - material: ARROW
+        amount: 1
+      - material: LEATHER_CHESTPLATE
+        amount: 1
+      - material: LEATHER_LEGGINGS
+        amount: 1
+      - material: LEATHER_BOOTS
+        amount: 1
+      - material: STONE_SWORD
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 16
+      - material: TORCH
+        amount: 32
+        
+  tank:
+    display-name: "&9&lTank"
+    icon: DIAMOND_CHESTPLATE
+    description:
+      - "&7Heavy armor specialist"
+      - "&7that can take a beating"
+    items:
+      - material: STONE_SWORD
+        amount: 1
+      - material: DIAMOND_CHESTPLATE
+        amount: 1
+      - material: DIAMOND_LEGGINGS
+        amount: 1
+      - material: IRON_BOOTS
+        amount: 1
+      - material: SHIELD
+        amount: 1
+      - material: COOKED_BEEF
+        amount: 24
+      - material: TORCH
+        amount: 32
+      - material: GOLDEN_APPLE
+        amount: 3
+        
+  mage:
+    display-name: "&d&lMage"
+    icon: BLAZE_ROD
+    description:
+      - "&7Wields magical powers"
+      - "&7with splash potions"
+    items:
+      - material: WOODEN_SWORD
+        amount: 1
+      - material: LEATHER_CHESTPLATE
+        amount: 1
+      - material: LEATHER_LEGGINGS
+        amount: 1
+      - material: LEATHER_BOOTS
+        amount: 1
+      - material: SPLASH_POTION
+        amount: 5
+        potion-type: HARMING
+      - material: SPLASH_POTION
+        amount: 3
+        potion-type: POISON
+      - material: POTION
+        amount: 5
+        potion-type: HEALING
+      - material: COOKED_BEEF
+        amount: 16
+      - material: TORCH
+        amount: 32
+
+# Treasure/Loot Configuration
+treasure:
+  common:
+    chance: 60
+    items:
+      - IRON_INGOT:1-5
+      - GOLD_INGOT:1-3
+      - COAL:5-15
+      - BREAD:3-8
+  rare:
+    chance: 30
+    items:
+      - DIAMOND:1-3
+      - EMERALD:1-5
+      - GOLDEN_APPLE:1-2
+      - ENCHANTED_BOOK:1
+  legendary:
+    chance: 10
+    items:
+      - DIAMOND_SWORD:1
+      - DIAMOND_CHESTPLATE:1
+      - ENCHANTED_GOLDEN_APPLE:1
+      - TOTEM_OF_UNDYING:1
+
+# Puzzle Settings
+puzzles:
+  types:
+    - PRESSURE_PLATE_SEQUENCE
+    - LEVER_COMBINATION
+    - PARKOUR_CHALLENGE
+    - MOB_CLEAR
+    - FIND_BUTTON
+  reward-multiplier: 1.5
+
+# Messages
+messages:
+  prefix: "&6&lAqua&e&lDungeons &8» &7"
+  dungeon-created: "&aYou have created a dungeon party!"
+  player-invited: "&aYou invited &e%player% &ato your dungeon party!"
+  invite-received: "&a%player% &7invited you to their dungeon! Use &e/dungeon accept &7or &c/dungeon decline"
+  invite-accepted: "&a%player% &7joined the dungeon party!"
+  invite-declined: "&c%player% &7declined your invitation."
+  dungeon-starting: "&aDungeon starting in &e%seconds% &aseconds!"
+  dungeon-started: "&a&lDungeon has begun! Find the treasure room to win!"
+  dungeon-complete: "&a&l✦ DUNGEON COMPLETE! ✦"
+  dungeon-failed: "&c&l✦ DUNGEON FAILED! ✦"
+  player-died: "&c%player% &7has fallen in battle!"
+  party-full: "&cThe party is already full! (Max 4 players)"
+  not-in-party: "&cYou are not in a dungeon party!"
+  already-in-party: "&cYou are already in a dungeon party!"
+  no-pending-invite: "&cYou have no pending dungeon invitations!"
+  player-not-found: "&cPlayer not found!"
+  not-host: "&cOnly the host can do this!"
+  kit-selected: "&aYou selected the &e%kit% &akit!"
+  treasure-found: "&6&l✦ TREASURE ROOM FOUND! ✦"

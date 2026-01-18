@@ -1,0 +1,20 @@
+name: AquaDungeons
+version: ${project.version}
+main: com.ylsoo.aquadungeons.AquaDungeons
+api-version: '1.21'
+author: Ylsoo
+description: A premium dungeon adventure plugin by Ylsoo
+
+commands:
+  dungeon:
+    description: Main dungeon command
+    usage: /<command> <host|invite|start|leave|kick|accept|decline|kit|stats>
+    aliases: [dg, dungeons]
+
+permissions:
+  aquadungeons.host:
+    description: Allows hosting dungeons
+    default: true
+  aquadungeons.admin:
+    description: Admin permissions for dungeons
+    default: op
